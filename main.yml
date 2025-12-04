@@ -1,0 +1,7 @@
+
+- name: Deploy monitoring stack
+  hosts: monitoring-server
+  become: yes
+  roles:
+    - monitoring
+

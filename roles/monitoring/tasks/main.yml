@@ -1,0 +1,29 @@
+- name: Create monitoring directory
+  file:
+    path: "{{ monitoring_dir }}"
+    state: directory
+
+- name: Create Docker network
+  community.docker.docker_network:
+    name: "{{ docker_network_name }}"
+    state: present
+
+- name: Copy local monitoring configuration
+  ansible.posix.synchronize:
+    src: "{{ playbook_dir }}/files/monitoring/"
+    dest: "{{ monitoring_dir }}"
+    recursive: yes
+    delete: no
+
+- name: Copy Alertmanager configuration
+  copy:
+    src: "{{ playbook_dir }}/files/monitoring/alertmanager/"
+    dest: "{{ monitoring_dir }}/alertmanager/"
+    owner: root
+    group: root
+    mode: '0755'
+
+- name: Start Docker Compose stack
+  community.docker.docker_compose_v2:
+    project_src: "{{ monitoring_dir }}"
+    state: present

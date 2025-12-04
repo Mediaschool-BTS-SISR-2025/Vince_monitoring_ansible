@@ -1,0 +1,4 @@
+
+docker_network_name: 'loki-net'
+monitoring_dir: '/home/etykx/monitoring'
+

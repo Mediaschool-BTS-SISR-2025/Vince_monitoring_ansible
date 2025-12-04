@@ -1,0 +1,117 @@
+{
+  "5671.e1e396b75d7b95ef461f.js": {
+    "src": "public/build/5671.e1e396b75d7b95ef461f.js",
+    "integrity": "sha384-t9xD0P0e5cUCnqk1H5S21DbWYV8+IFNGkVpPTrtsvoRjgwTySxe2n91/VHtjStjA sha512-ho2Jw/W8aWmCbUBAl+oxjv81gjfj+HC7Tq0NRpjnMuPwTyKIMaOo98tRXIuAtzK0XeCZ1A9RIabyTkyFVfyEBA=="
+  },
+  "5923.b9c876b4bf528d8511cb.js": {
+    "src": "public/build/5923.b9c876b4bf528d8511cb.js",
+    "integrity": "sha384-bxhQhAMIjFdx62Awv48PFdHSGIZHtWAEDLr0HAYWL93hm6JM7AT7Rlu/ibNnbmpQ sha512-BxuQQ6xHaNCOxCACvkYUdQo+GYAKwJwemG3pJj3u0GNWKmeu9AbVFS8HiovpIJh7IiEwjI2f9m0xD10Jk0WN6A=="
+  },
+  "6029.bdcbf27bcdd36812f646.js": {
+    "src": "public/build/6029.bdcbf27bcdd36812f646.js",
+    "integrity": "sha384-e/obC5KsjNUnCeEI9ByqIxk5afp7DXFSOFmJZp+IqGEQTWjY9Fdarr8WmXCMIHij sha512-0EN/mo52g2Xe7mLtx0uY+0pgJZw6xeVPiXNp3K/9EX2IOgOEGc8Nw0xeGlGSE9iFgzIF1WDCsiwRI/xMf7JN4g=="
+  },
+  "7031.047b15171c23b248efa0.js": {
+    "src": "public/build/7031.047b15171c23b248efa0.js",
+    "integrity": "sha384-fP1aRTAUHw5OW0dQK4lRgn0HeaJhCRDozzF3PLls5PJJsTpaIn9PUZ5J1DXVaPCl sha512-8SqQUrHxAjqyeIZt9YYCS9YEwio44kyFhUOOTBmLvn/b/GYRskH/UHwud/byNXsOmkT8/s8/q5Qn5JYjWtumlw=="
+  },
+  "7249.3bea4aaf890f89fdad45.js": {
+    "src": "public/build/7249.3bea4aaf890f89fdad45.js",
+    "integrity": "sha384-IUROR85conOW67h39hcbjSH0yrhISiWOULtAD3D/BRE2NuiS1TCCsx1YNc0aqzMC sha512-r10C+DeITW7CfS5kcfqbQWwYriNj90ykvbnQFnCVIrSsWwy7wBmeo3ZlhicihF0W769Jg/vTRQ5muyZwR+GRIQ=="
+  },
+  "9414.642bfe0d5eb16efd0c16.js": {
+    "src": "public/build/9414.642bfe0d5eb16efd0c16.js",
+    "integrity": "sha384-o9pLyQSKd8E80bAyFIhB+W8F7KRfEHIjbFVej8miF2mpaLAnGHllwSc6chM2L5CO sha512-29kTj1V+Mn4DRSWwEXHEzYGxLiNlVnvEDxTLzZ+eUAYwq1FrJ1Y72qkT8XJcz5oeaN60Qg9oM2gHtyrGS/r2hQ=="
+  },
+  "app.css": {
+    "src": "public/build/grafana.app.1f6473bb54b1e1647be8.css",
+    "integrity": "sha384-dfbC2tTYjeW7/ml0CcHzJoSMlJMtNI1aruKmoypJ+BRvvSnuBT0U5wjnaXwfKkxu sha512-1QKL7DOg0FUJTfOgJv6/XffTqmLZKLsvX/4BuxuZ+SC4p23i0D/zGNto4M6WlwaseSKLJRVVXdNn0GEb7V6XEw=="
+  },
+  "app.js": {
+    "src": "public/build/app.8385deda1df49aa75ec2.js",
+    "integrity": "sha384-dKQwF/aD4UY3LcNKLOlstbCUyFYn0EpSPXHFVNnY3/lZIotrAI6hlkagKq8Nh+Nm sha512-MJnC0QQd+TWN7wm4mvs3OIkQhD4kirAuZzKuJCG/p1D7QRzLCeKwLzlE9EW/zx03RscKbwW7lY/ILcfkH3sDvA=="
+  },
+  "dark.css": {
+    "src": "public/build/grafana.dark.1e8d85816912aadbbba5.css",
+    "integrity": "sha384-iL7EVX864dPoszvA6v9qQyMQD6dp9y7u2rLhbTwTU3TjKNRx6PbHRqxx5ERbqWvp sha512-KIjAd88mDdC7qHsYHDGI1r7V49bP8QJqFxGum0Ka/B4njloIQHap1rqLqAM49Wn3k210L4PE0xXBakFr1ewCsQ=="
+  },
+  "dark.js": {
+    "src": "public/build/dark.b66fa87185b9a313ec14.js",
+    "integrity": "sha384-oz9q9EBDw+twxlALCD5QzkJRjZiOZR+WDEAt35EcViUuRL22/Zbn4KHk8Pf6kfwR sha512-4/Pr+CEqiArbJ7Z/ORI58QApteajOzVmT0bB2jEK+OppxFYZoLPEP7I1pdrNwjUOyANfDKgVMidoBl+VHs4c/Q=="
+  },
+  "light.css": {
+    "src": "public/build/grafana.light.111a5a99fcebc0962ddc.css",
+    "integrity": "sha384-WVO3bNwY4UcDa+B5m+YDTeT3+6TBalU0z0Z4SvMoGCvPdQ6aItn13/yhmCMxePO2 sha512-vVot/WX/zIomKF8D+Rua4pub7W3dfBK7PFfYYpTD01ZFbmmtiEQMftmh4nTgozlUHnMMlCKSb6BgV3EMkEw1uQ=="
+  },
+  "light.js": {
+    "src": "public/build/light.827d442410485e491818.js",
+    "integrity": "sha384-znPdUOX43SpuEwJpt/9RfEwWqXtWjIiV6L8Ypibg5mtXVtlJI23JFK3Za8alPtpl sha512-k+yruU7Jwn9wX01Xif/1S8eKNpBidSbGS6pYXuL0/pwi/YlUNJv8kka984wFTmPpJyqkCntdw+AOsDaYG39VDg=="
+  },
+  "runtime.js": {
+    "src": "public/build/runtime.a37cc2f12a959f33871a.js",
+    "integrity": "sha384-OlQ4i77XSxKsFD8ELN1BzdX1qzdWKgV5jpyHea7a/6WqwNMklM8V6Rf0CmhSMhxr sha512-0CPE/q8gcqp5WaaXKeQhD2vuyYlpB50Ni+bUu/Dd99LhYne71IXj3IYmffh4tcxCc13VquI5mILZAdz8noU9JQ=="
+  },
+  "swagger.css": {
+    "src": "public/build/grafana.swagger.d0a2da197b9827204ac1.css",
+    "integrity": "sha384-WCNS9FySedugIyb8fkjUCt0U2ZQWKifCFICWKaBB/1X1roVDZiilm+hPnmFyt35H sha512-InI1FqWH/FNfgMiG9BCcL+2MIiBDQVc9nq7A5Ik4LFbbEhQ11exrTCBjOV6c35XvLVho87+z0uVbh4UbgkHxBA=="
+  },
+  "swagger.js": {
+    "src": "public/build/swagger.06875a6266679f54141d.js",
+    "integrity": "sha384-9+rruJWrR4m9JU3CTB5SGSsUUm8tKi0wELjCMcZBSZkggjpp0xL7fyAOrxokadLG sha512-7jFz7OXAIuYu2dxVvER2LnxNuj1BBfM492zP79wbIK6M/aQEWxpmA0DGgfN5J5qm5oHS53ZyrM9+XIDcS8L9Jw=="
+  },
+  "entrypoints": {
+    "app": {
+      "assets": {
+        "js": [
+          "public/build/runtime.a37cc2f12a959f33871a.js",
+          "public/build/6029.bdcbf27bcdd36812f646.js",
+          "public/build/5671.e1e396b75d7b95ef461f.js",
+          "public/build/7031.047b15171c23b248efa0.js",
+          "public/build/5923.b9c876b4bf528d8511cb.js",
+          "public/build/9414.642bfe0d5eb16efd0c16.js",
+          "public/build/app.8385deda1df49aa75ec2.js"
+        ],
+        "css": [
+          "public/build/grafana.app.1f6473bb54b1e1647be8.css"
+        ]
+      }
+    },
+    "swagger": {
+      "assets": {
+        "js": [
+          "public/build/runtime.a37cc2f12a959f33871a.js",
+          "public/build/6029.bdcbf27bcdd36812f646.js",
+          "public/build/5671.e1e396b75d7b95ef461f.js",
+          "public/build/7249.3bea4aaf890f89fdad45.js",
+          "public/build/5923.b9c876b4bf528d8511cb.js",
+          "public/build/swagger.06875a6266679f54141d.js"
+        ],
+        "css": [
+          "public/build/grafana.swagger.d0a2da197b9827204ac1.css"
+        ]
+      }
+    },
+    "dark": {
+      "assets": {
+        "js": [
+          "public/build/runtime.a37cc2f12a959f33871a.js",
+          "public/build/dark.b66fa87185b9a313ec14.js"
+        ],
+        "css": [
+          "public/build/grafana.dark.1e8d85816912aadbbba5.css"
+        ]
+      }
+    },
+    "light": {
+      "assets": {
+        "js": [
+          "public/build/runtime.a37cc2f12a959f33871a.js",
+          "public/build/light.827d442410485e491818.js"
+        ],
+        "css": [
+          "public/build/grafana.light.111a5a99fcebc0962ddc.css"
+        ]
+      }
+    }
+  }
+}
